@@ -1,0 +1,21 @@
+
+#aboutSection {
+    border: 15px dotted red;
+}
+
+.linkSection{
+    border: 5px solid blue;
+}
+
+h1{
+    text-align: center;
+    background-color:lime
+}
+
+#futureJobsSection{
+    border: 10px dashed;
+}
+
+#page{
+    background-image: url("https://www.freepik.com/free-photo/group-young-people-doing-experiments-robotics-laboratory-robot-tools-table_59151118.htm#fromView=keyword&page=1&position=1&uuid=68ba497a-1b3d-4441-bf43-1d7a99a083d3&query=Robotic+workshop") ;
+}
